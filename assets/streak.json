@@ -1,10 +1,10 @@
 {
-  "today": "2026-12-07",
-  "activeToday": false,
+  "today": "2026-12-08",
+  "activeToday": true,
   "current": {
-    "start": null,
-    "end": null,
-    "days": 0
+    "start": "2026-12-07",
+    "end": "2026-12-08",
+    "days": 2
   },
   "longest": [
     {
@@ -23,12 +23,8 @@
       "days": 5
     }
   ],
-  "activeDays": 77,
+  "activeDays": 79,
   "recent": [
-    {
-      "date": "2026-11-08",
-      "active": true
-    },
     {
       "date": "2026-11-09",
       "active": true
@@ -143,7 +139,11 @@
     },
     {
       "date": "2026-12-07",
-      "active": false
+      "active": true
+    },
+    {
+      "date": "2026-12-08",
+      "active": true
     }
   ]
 }
