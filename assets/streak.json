@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-08",
-  "activeToday": true,
+  "today": "2026-12-09",
+  "activeToday": false,
   "current": {
     "start": "2026-12-07",
     "end": "2026-12-08",
@@ -25,10 +25,6 @@
   ],
   "activeDays": 79,
   "recent": [
-    {
-      "date": "2026-11-09",
-      "active": true
-    },
     {
       "date": "2026-11-10",
       "active": true
@@ -144,6 +140,10 @@
     {
       "date": "2026-12-08",
       "active": true
+    },
+    {
+      "date": "2026-12-09",
+      "active": false
     }
   ]
 }
