@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "firstCommit": "2026-02-07",
-  "commits": 699,
-  "repositories": 23,
-  "linesWritten": 153931,
+  "commits": 862,
+  "repositories": 26,
+  "linesWritten": 210024,
   "languages": [
     {
       "name": "TypeScript",
-      "lines": 89592
-    },
-    {
-      "name": "CSS",
-      "lines": 12061
-    },
-    {
-      "name": "JavaScript",
-      "lines": 11819
+      "lines": 111831
     },
     {
       "name": "HTML",
-      "lines": 10513
+      "lines": 24816
     },
     {
       "name": "Java",
-      "lines": 9057
+      "lines": 19107
+    },
+    {
+      "name": "CSS",
+      "lines": 17697
+    },
+    {
+      "name": "JavaScript",
+      "lines": 12931
     },
     {
       "name": "C#",
@@ -31,11 +31,11 @@
     },
     {
       "name": "SQL",
-      "lines": 5756
+      "lines": 8126
     },
     {
       "name": "Python",
-      "lines": 4056
+      "lines": 4334
     },
     {
       "name": "Portugol",
@@ -43,7 +43,7 @@
     },
     {
       "name": "PowerShell",
-      "lines": 169
+      "lines": 274
     },
     {
       "name": "Shell",
