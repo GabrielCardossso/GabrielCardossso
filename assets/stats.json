@@ -1,13 +1,13 @@
 {
   "updatedAt": "2026-12-21",
   "firstCommit": "2026-02-07",
-  "commits": 953,
+  "commits": 984,
   "repositories": 26,
-  "linesWritten": 222869,
+  "linesWritten": 232293,
   "languages": [
     {
       "name": "TypeScript",
-      "lines": 115601
+      "lines": 124151
     },
     {
       "name": "HTML",
@@ -15,7 +15,7 @@
     },
     {
       "name": "CSS",
-      "lines": 23533
+      "lines": 23539
     },
     {
       "name": "Java",
@@ -23,7 +23,7 @@
     },
     {
       "name": "JavaScript",
-      "lines": 15970
+      "lines": 16838
     },
     {
       "name": "C#",
