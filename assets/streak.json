@@ -19,11 +19,11 @@
     },
     {
       "start": "2026-12-14",
-      "end": "2026-12-18",
-      "days": 5
+      "end": "2026-12-21",
+      "days": 8
     }
   ],
-  "activeDays": 89,
+  "activeDays": 91,
   "recent": [
     {
       "date": "2026-11-25",
@@ -123,11 +123,11 @@
     },
     {
       "date": "2026-12-19",
-      "active": false
+      "active": true
     },
     {
       "date": "2026-12-20",
-      "active": false
+      "active": true
     },
     {
       "date": "2026-12-21",
