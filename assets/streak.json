@@ -1,10 +1,10 @@
 {
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "activeToday": false,
   "current": {
-    "start": "2026-12-28",
-    "end": "2026-12-30",
-    "days": 3
+    "start": null,
+    "end": null,
+    "days": 0
   },
   "longest": [
     {
@@ -25,10 +25,6 @@
   ],
   "activeDays": 94,
   "recent": [
-    {
-      "date": "2026-12-02",
-      "active": true
-    },
     {
       "date": "2026-12-03",
       "active": true
@@ -143,6 +139,10 @@
     },
     {
       "date": "2026-12-31",
+      "active": false
+    },
+    {
+      "date": "2027-01-01",
       "active": false
     }
   ]
