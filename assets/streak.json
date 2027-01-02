@@ -1,5 +1,5 @@
 {
-  "today": "2027-01-01",
+  "today": "2027-01-02",
   "activeToday": false,
   "current": {
     "start": null,
@@ -25,10 +25,6 @@
   ],
   "activeDays": 94,
   "recent": [
-    {
-      "date": "2026-12-03",
-      "active": true
-    },
     {
       "date": "2026-12-04",
       "active": false
@@ -143,6 +139,10 @@
     },
     {
       "date": "2027-01-01",
+      "active": false
+    },
+    {
+      "date": "2027-01-02",
       "active": false
     }
   ]
